@@ -54,6 +54,3 @@ En conclusión, esta actividad consolidó los conocimientos en graficación, dem
 - Bootstrap 5  
 - Git y GitHub  
 
----
-
-## 📂 Estructura del proyecto
